@@ -1,3 +1,4 @@
+import '../cobertura-conversas.js'
 import '../styles/globals.css'
 
 function MyApp({ Component, pageProps }) {
