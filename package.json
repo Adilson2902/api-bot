@@ -1,17 +1,21 @@
 {
   "name": "api-ibm",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "test": "node --test tests/assistant.test.mjs",
+    "check": "npm run build && npm test"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "ibm-watson": "^6.0.3",
-    "next": "10.0.9",
-    "react": "17.0.1",
-    "react-dom": "17.0.1"
+    "ibm-watson": "11.0.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   }
 }

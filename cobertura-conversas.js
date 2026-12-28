@@ -29,6 +29,8 @@
       valid = fail <= done;
     return {
       'Casos planejados': num(total),
+      'Tempo de avaliação do plano': duration((total * seconds) / 60),
+      'Acertos mínimos para a meta': Math.ceil((total * goal) / 100 - 1e-8),
       'Fora de contexto': num((100 * edge) / total) + '%',
       'Cobertura até agora': num(Math.min(100, (100 * done) / total)) + '%',
       'Casos restantes': pending,
